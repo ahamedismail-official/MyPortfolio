@@ -309,6 +309,13 @@ const CERTIFICATIONS = [
     category: 'Productivity Tools',
     badge: 'State Gov. TN',
     featured: false
+  },
+  {
+    title: 'Claude 101',
+    issuer: 'Anthropic',
+    category: 'Generative AI',
+    badge: 'Completed',
+    featured: true
   }
 ];
 
