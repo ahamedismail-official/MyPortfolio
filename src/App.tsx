@@ -112,7 +112,7 @@ const PROJECTS = [
     patentLinked: true,
     researchLinked: true,
     highlight: true,
-    liveUrl: 'https://cardiovisionai.onrender.com',
+    liveUrl: 'https://cardiovisionai-t5kz.onrender.com',
     githubUrl: 'https://github.com/ahamedismail-official/CardioVisionAI',
   },
   {
