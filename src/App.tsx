@@ -78,10 +78,10 @@ const RESEARCH_DETAILS = {
   paperPdfUrl: '/files/cardiovision_research_paper.pdf',
   certificateImgUrl: '/files/certificate.png',
   authors: [
+    'Ahamed Ismail',
     'Vishnu Radhakrishnan',
     'Vineetha Varghese',
     'Vijayalakshmi',
-    'Ahamed Ismail',
     'Aishwarya'
   ],
   institution: 'Department of Computer Science and Engineering, Rathinam Technical Campus, Coimbatore, India',
